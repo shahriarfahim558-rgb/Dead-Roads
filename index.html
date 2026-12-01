@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dead Roads</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="assets/index-B2FDO6vh.js"></script>
+    <link rel="stylesheet" crossorigin href="assets/index-DZcfvT6H.css">
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- Loading screen -->
+    <div id="loading" class="screen">
+      <div class="loading-box">
+        <div class="title">DEAD ROADS</div>
+        <div class="bar"><div class="bar-fill" id="loading-fill"></div></div>
+        <div class="loading-text" id="loading-text">Loading…</div>
+      </div>
+    </div>
+
+    <!-- Character select -->
+    <div id="select" class="screen hidden">
+      <div class="select-header">
+        <div class="title">DEAD ROADS</div>
+        <div class="subtitle">Choose your survivor</div>
+      </div>
+      <div class="select-footer">
+        <div class="cards">
+          <button class="card" data-id="survivor">
+            <span class="card-name">Survivor</span>
+            <span class="card-desc">Packed light and ready to move.</span>
+          </button>
+          <button class="card" data-id="woodcutter">
+            <span class="card-name">Woodcutter</span>
+            <span class="card-desc">Knows these forests better than anyone.</span>
+          </button>
+        </div>
+        <button id="start-btn" class="start-btn">Start</button>
+        <div class="hint">← → to choose · Enter to start</div>
+      </div>
+    </div>
+
+    <!-- In-game HUD -->
+    <div id="hud" class="hidden">
+      <div class="hud-name" id="hud-name"></div>
+      <div class="hud-prompt hidden" id="hud-prompt"></div>
+      <div class="hud-speed hidden" id="hud-speed">
+        <div class="hud-vehicle" id="hud-vehicle"></div>
+        <span id="hud-speed-value">0</span><span class="unit">km/h</span>
+        <div class="hud-alt hidden" id="hud-alt"></div>
+      </div>
+      <div class="scope hidden" id="scope"></div>
+      <div class="crosshair hidden" id="crosshair"><i class="ch-t"></i><i class="ch-b"></i><i class="ch-l"></i><i class="ch-r"></i><b></b></div>
+      <div class="hitmarker" id="hitmarker"></div>
+      <div class="hud-ammo hidden" id="hud-ammo">
+        <div class="ammo-name" id="ammo-name"></div>
+        <div class="ammo-count" id="ammo-count"><span id="ammo-mag">0</span><span class="ammo-reserve" id="ammo-reserve"></span></div>
+      </div>
+      <div class="hud-slots" id="hud-slots"></div>
+      <div class="hud-help" id="hud-help"></div>
+      <div class="hud-lock" id="hud-lock">Click to play (mouse look &amp; shooting)</div>
+    </div>
+
+    <script src="touch-controls.js"></script>
+  </body>
+</html>
